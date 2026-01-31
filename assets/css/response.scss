@@ -1,0 +1,339 @@
+@media (max-width: 650px) {
+  .concept-section {
+    padding-top: 24px;
+
+    &-logo {
+      max-width: 100%;
+      height: auto;
+      flex-direction: column;
+      gap: 35px;
+      p::before,
+      p::after {
+        top: -17px;
+        left: 50%;
+      }
+    }
+
+    &-content {
+      .br-sp {
+        display: block;
+      }
+      h3 {
+        margin-top: 48px;
+      }
+    }
+  }
+  .collection-section-bubble {
+    padding-inline: 0;
+  }
+
+  .collection-section-item .item-header-img {
+    width: 180px;
+    height: 260px;
+    img {
+      display: none;
+    }
+
+    .img-sp {
+      display: block;
+      height: 100%;
+    }
+  }
+
+  .benefit-section {
+    padding-inline: 20px;
+    
+    &-link {
+        .btn-link {
+            width: 160px;
+            height: 50px;
+        }
+    }
+  }
+
+  .gold-section {
+    padding-inline: 0;
+    padding-top: 60px;
+    padding-bottom: 70px;
+    &-header {
+        &-img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 48px;
+        }
+        h3 {
+            margin-bottom: 28px;
+        }
+    }
+    &-content {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+        &-img {
+            max-width: calc(100% - 35px);
+            height: auto;
+            h4 {
+                right: -20px;
+            }
+        }
+        &-text {
+            max-width: 100%;
+            padding-inline: 20px;
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+    &-animation {
+        margin-top: 20px;
+        margin-bottom: 75px;
+        .item-card {
+            padding-left: 20px;
+            padding-right: 0;
+        }
+    }
+  }
+}
+
+@media (max-width: 540px) {
+  section {
+    padding-inline: 20px;
+  }
+  .fv-section {
+    padding-top: 160px;
+    background-position: center;
+    &-title {
+      margin-bottom: 70px;
+      p {
+        font-size: 26px;
+      }
+      p::before,
+      p::after {
+        left: 46%;
+      }
+    }
+    &-img {
+      max-width: 333px;
+      height: 269px;
+    }
+  }
+
+  .set-section {
+    &-paper-top,
+    &-paper-bottom {
+      left: -20px;
+      width: calc(100% + 20px);
+    }
+    &-paper-top {
+    }
+    &-items {
+      padding-inline: 0;
+    }
+  }
+
+  .benefit-section {
+    &-img {
+        width: 100%;
+    }
+  }
+  .gold-section {
+    &-footer {
+        .gold-section-content {
+            padding-left: 0;
+            &-img {
+                max-width: 100%;
+                padding-left: 40px;
+                h4 {
+                    left: 0;
+                }
+            }
+        }
+    }
+    &-detail {
+        &-item {
+            width: 160px;
+            img {
+                width: 100%;
+            }
+        }
+    }
+  }
+
+}
+
+@media (max-width: 425px) {
+  .top-btn {
+    display: block;
+  }
+  .concept-section {
+    &-content {
+      h3 {
+        font-size: 18px;
+      }
+      p {
+        font-size: 14px;
+      }
+    }
+    &-logo {
+      &-top {
+        display: block;
+      }
+    }
+  }
+  .collection-section {
+    margin-top: 88px;
+    background-image: url(../img/wicked_collection_bg_sp.jpg);
+    padding-top: 285px;
+    padding-inline: 20px;
+    padding-bottom: 138px;
+    overflow-x: clip;
+    &-bubble {
+      background-image: url(../img/wicked_bubble_sp.png);
+      top: -286px;
+      img {
+        display: none;
+      }
+      .img-sp {
+        display: block;
+      }
+    }
+
+    &-title {
+      h2 {
+        font-size: 40px;
+      }
+      p {
+        font-size: 14px;
+      }
+    }
+
+    &-items {
+      padding-top: 28px;
+      .item-silver {
+        .item-header {
+          gap: 5px;
+        }
+      }
+    }
+
+    &-item {
+      .item-header-content {
+        position: relative;
+        z-index: 0;
+        img {
+          display: none;
+        }
+        .img-sp {
+          display: block;
+          position: absolute;
+          z-index: -1;
+          width: 180px;
+          height: 290px;
+          object-fit: cover;
+          top: 50%;
+          left: -15px;
+          transform: translate(0, -50%);
+        }
+        p {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+
+  .set-section {
+    padding-top: 30px;
+    padding-bottom: 94px;
+    &-paper-top {
+      height: 118px;
+    }
+    &-paper-bottom {
+      height: 106px;
+    }
+    &-title {
+      h2 {
+        font-size: 32px;
+      }
+      p {
+        font-size: 14px;
+      }
+    }
+    &-items {
+      padding-bottom: 0;
+      overflow: unset;
+      .swiper-button-prev.direction,
+      .swiper-button-next.direction,
+      .swiper-pagination {
+        bottom: -130px;
+      }
+      .swiper-button-prev.direction {
+        left: 30px;
+      }
+      .swiper-button-next.direction {
+        right: 30px;
+      }
+      .swiper-pagination {
+        transform: translate(-50%, 25%);
+      }
+    }
+    &-footer {
+      margin-top: 48px;
+      padding-inline: 0;
+      word-break: auto-phrase;
+    }
+  }
+
+  .benefit-section {
+    padding-top: 146px;
+    padding-bottom: 28px;
+    &-img {
+        margin-bottom: 57px;
+        img {
+            display: none;
+        }
+        .img-sp {
+            display: block;
+        }
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .concept-section {
+    &-bg {
+      &-pc {
+        display: none;
+      }
+      &-sp {
+        display: block;
+      }
+    }
+  }
+  .collection-section {
+    &-item {
+      .item-header-content {
+        margin-right: -18px;
+      }
+    }
+    &-items {
+      .item-silver {
+        .item-header-img {
+          margin-right: -20px;
+        }
+        .item-header-content {
+          margin-right: 0;
+          margin-left: -10px;
+        }
+      }
+    }
+  }
+  .styling-section {
+    .swiper .swiper-button-next {
+        right: 0;
+    }
+    .swiper .swiper-button-prev {
+        left: 0;
+    }
+  }
+}
+// wicked_bubble_sp.png
